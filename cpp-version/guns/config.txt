@@ -1,71 +1,71 @@
 [F2]
 Width=58
 Height=63
-X=850
+X=738
 Y=102
 
 [R4C]
 Width=55
 Height=60
-X=850
+X=738
 Y=102
 
 [SCORPION]
 Width=56
 Height=61
-X=850
+X=738
 Y=106
 
 [SMG 12]
 Width=56
 Height=64
-X=850
+X=738
 Y=103
 
 [SMG 11]
 Width=55
 Height=64
-X=851
+X=739
 Y=104
 
 [GRIM]
 Width=57
 Height=64
-X=850
+X=738
 Y=105
 
 [AK-12]
 Width=57
 Height=64
-X=849
+X=737
 Y=105
 
 [T-5 SMG]
 Width=56
 Height=62
-X=851
+X=739
 Y=104
 
 [MP7]
 Width=61
 Height=68
-X=848
+X=736
 Y=102
 
 [KAPKAN]
 Width=53
 Height=63
-X=852
+X=740
 Y=105
 
 [UPM]
 Width=56
 Height=64
-X=850
+X=738
 Y=105
 
 [KAID]
 Width=62
 Height=62
-X=848
+X=736
 Y=106

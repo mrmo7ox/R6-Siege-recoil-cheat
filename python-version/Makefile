@@ -1,6 +1,9 @@
 SRC = cheat.py
 
 all:
+	c++ main.cpp
+
+py:
 	python -m PyInstaller --onefile --console --name cheat \
 		--add-data "guns;guns" \
 		--hidden-import numpy \
